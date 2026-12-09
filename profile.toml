@@ -1,0 +1,115 @@
+# ---------------------------------------------------------------------------
+#  profile.toml: the only file you need to edit.
+#  Every value below is a PLACEHOLDER. Replace them with your own.
+#  Then run:  python scripts/build.py   (or let the GitHub Action do it)
+# ---------------------------------------------------------------------------
+
+[user]
+github  = "bibeklakra91"          # GitHub username: stats are fetched for this account
+prompt  = "bibek@lakra"           # header line, like user@host in a terminal
+# Uptime is counted from this date (your birthday, if you like).
+# Leave it empty ("") to count from the day you joined GitHub.
+uptime_since = "2000-01-01"
+
+[art]
+# "photo"     -> convert the image at `photo` into ASCII
+# "avatar"    -> download your GitHub avatar and convert that
+# "blackhole" -> a generated black hole, no photo needed
+# "file"      -> use ready-made ASCII art from `file`, as-is
+source   = "photo"
+photo    = "assets/photo.png"
+file     = "assets/art.txt"
+width    = 40      # columns of ASCII art
+contrast = 1.25    # >1 = punchier portrait
+crop     = 1.0     # <1 zooms into the centre of the photo (0.8 = 80% crop)
+invert   = false   # true if your portrait comes out as a negative
+
+[layout]
+width = 60         # columns of the info panel (each row is padded to this)
+
+# Colours for the two SVG cards. The README shows the right one for the
+# viewer's GitHub theme.
+[theme.dark]
+background = "#161b22"
+text       = "#c9d1d9"
+key        = "#ffa657"
+value      = "#a5d6ff"
+dots       = "#616e7f"
+added      = "#3fb950"
+deleted    = "#f85149"
+
+[theme.light]
+background = "#f6f8fa"
+text       = "#24292f"
+key        = "#953800"
+value      = "#0a3069"
+dots       = "#c2cfde"
+added      = "#1a7f37"
+deleted    = "#cf222e"
+
+# ---------------------------------------------------------------------------
+#  Panel content, top to bottom.
+#  Each [[panel]] block is one section. `title = ""` means no divider line.
+#  rows = [ ["Key", "Value"], ... ]   use "" as a value to skip a row.
+#  {uptime} inside a value is replaced with the live uptime.
+# ---------------------------------------------------------------------------
+
+[[panel]]
+title = ""
+rows = [
+  ["OS",       "Windows 11, Ubuntu 24.04, Android 15"],
+  ["Uptime",   "{uptime}"],
+  ["Host",     "Your University / Company"],
+  ["Kernel",   "Your Role, e.g. Software Engineer"],
+  ["IDE",      "VS Code, IntelliJ IDEA"],
+]
+
+[[panel]]
+title = ""
+rows = [
+  ["Languages.Programming", "JavaScript, Python, Java, C++"],
+  ["Languages.Computer",    "HTML, CSS, SQL, Markdown"],
+  ["Languages.Real",        "English, Hindi"],
+]
+
+[[panel]]
+title = ""
+rows = [
+  ["Frameworks", "React, Node.js, Express, Spring Boot"],
+  ["Tools",      "Git, Docker, Postman, Linux"],
+  ["Hobbies.Software", "Open source, side projects"],
+  ["Hobbies.Hardware", "Building PCs"],
+]
+
+[[panel]]
+title = "Hardware"
+rows = [
+  ["CPU",    "Your CPU model"],
+  ["GPU",    "Your GPU model"],
+  ["Memory", "16 GB"],
+]
+
+[[panel]]
+title = "Contact"
+rows = [
+  ["Email.Personal", "you@example.com"],
+  ["LinkedIn",       "your-linkedin-handle"],
+  ["Website",        "yourname.github.io"],
+  ["Discord",        "your-discord"],
+]
+
+# The GitHub Stats section is generated from live data. Remove a name from
+# `show` to hide that stat. "loc" (lines of code) reads every repo's history:
+# the first run takes a while, later runs use cache/loc.json.
+[stats]
+title = "GitHub Stats"
+show  = ["repos", "stars", "contributions", "followers", "loc"]
+
+# Links shown as plain text under the card (SVG images can't hold clickable
+# links on GitHub). Set links = [] to hide the line.
+[footer]
+links = [
+  ["Website",  "https://yourname.github.io"],
+  ["LinkedIn", "https://www.linkedin.com/in/your-linkedin-handle"],
+  ["Email",    "mailto:you@example.com"],
+]
