@@ -16,7 +16,9 @@ bibek@lakra ------------------------------------------
 ```
 
 Everything personal lives in **`profile.toml`**. You shouldn't need to touch
-anything else.
+anything else. Don't edit `README.md` directly: it is regenerated on every
+run. To add your own Markdown below the card (an intro, badges, a quote),
+put it in **`extra.md`** and it is appended as-is.
 
 ## Setup (about 5 minutes)
 
